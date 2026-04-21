@@ -1,0 +1,34 @@
+[
+  {
+    "id": "admin-1",
+    "name": "Admin User",
+    "email": "admin@university.edu",
+    "password": "$2a$10$3SlQr372qOd0FyEzA2js.eSHt6kmDEVRFhCc0vcqQPqlvtMa47S0e",
+    "role": "admin",
+    "studentId": "ADMIN001"
+  },
+  {
+    "id": "faculty-1",
+    "name": "Faculty User",
+    "email": "faculty@university.edu",
+    "password": "$2a$10$6sow8LqamfhVLWeZ0GmtLutJjgfBWAV8LcdgmAeG67g4/E8zSP4nm",
+    "role": "faculty",
+    "studentId": "FAC001"
+  },
+  {
+    "id": "student-1",
+    "name": "Student User",
+    "email": "student@university.edu",
+    "password": "$2a$10$zWRQD.RF604UIMAB8zQaauHoEI34m1FkJOvXSfyNnPDSGBhJbsmTC",
+    "role": "student",
+    "studentId": "STU1001"
+  },
+  {
+    "id": "user-1776753493921",
+    "name": "Sanjana Singh",
+    "email": "Sanjana@gmail.com",
+    "password": "$2a$10$suMN/ZUoqC/BBjXfMkOmtOfcAt2qC1Ka4agIj/d8S2OsTohvEM3Rq",
+    "role": "faculty",
+    "studentId": "std02"
+  }
+]
